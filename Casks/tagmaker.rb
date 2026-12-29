@@ -1,8 +1,18 @@
 cask "tagmaker" do
-  version "0.1.1"
-  sha256 "f489aa04224b5e6562bac8bc27d8fd55f8e5e829b2d6787c0580dd0f8aa29947"
+  version "0.3.0"
+  sha256 "9e84b343610072c85cbd7251eaa6ab7144414709c5c313a4c8f87aaad721d93c"
 
-  url "https://github.com/deltabydelta/TagMaker/releases/download/v#{version}/TagMaker-#{version}.dmg"
+  # While the repository is private, GitHub sends the DMG only with a login and
+  # through its API. The number there is the DMG in the release.
+  if (token = ENV.fetch("HOMEBREW_GITHUB_API_TOKEN", nil))
+    url "https://api.github.com/repos/deltabydelta/TagMaker/releases/assets/966796146",
+        header: [
+          "Accept: application/octet-stream",
+          "Authorization: Bearer #{token}",
+        ]
+  else
+    url "https://github.com/deltabydelta/TagMaker/releases/download/v#{version}/TagMaker-#{version}.dmg"
+  end
   name "TagMaker"
   desc "Turns SVG drawings and names into layered 3D tags for printing"
   homepage "https://github.com/deltabydelta/TagMaker"
