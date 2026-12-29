@@ -1,21 +1,17 @@
 # homebrew-tap
 
-Mac programs by [deltabydelta](https://github.com/deltabydelta). Each line below is all you need.
+Install lines for my Mac programs.
 
 | Program | What it does | Install |
 |---|---|---|
-| [Talkthread](https://github.com/deltabydelta/talkthread) | Speak, and the words appear at your cursor | `brew install --cask deltabydelta/tap/talkthread` |
+| [Talkthread](https://github.com/deltabydelta/talkthread) | Speak, and your words appear at the cursor | `brew install --cask deltabydelta/tap/talkthread` |
 | [Paperthread](https://github.com/deltabydelta/paperthread) | Read a paper and check what you took from it | `brew install --cask deltabydelta/tap/paperthread` |
-| [syshud](https://github.com/deltabydelta/syshud) | A minimal system monitor for the menu bar or the desktop | `brew install deltabydelta/tap/syshud` |
+| [syshud](https://github.com/deltabydelta/syshud) | See CPU, GPU and memory use in the menu bar or on the desktop | `brew install deltabydelta/tap/syshud` |
 
-Talkthread and Paperthread have no paid Apple signature. macOS stops them at the first start: open System Settings, then Privacy &
-Security, and click "Open Anyway".
+Talkthread and Paperthread have no paid Apple signature, so macOS blocks them at the first start. Open System Settings, then
+Privacy & Security, and click "Open Anyway".
 
-## Releases
+## For maintainers
 
-Talkthread and Paperthread update their files here with their own `tools/publish.sh`.
-
-To release a new syshud version: tag the syshud repo, compute the new
-tarball's sha256 (`curl -sL <tag tarball url> | shasum -a 256`), update
-`url` and `sha256` in `Formula/syshud.rb`, commit, push. Full procedure is
-in the syshud README under "Making changes and releasing a new version".
+`tools/publish.sh` in the projects of Talkthread and Paperthread updates their files here. For syshud, change `url` and `sha256`
+in `Formula/syshud.rb` by hand. The [syshud page](https://github.com/deltabydelta/syshud#for-maintainers) shows how.
