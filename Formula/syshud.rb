@@ -2,7 +2,7 @@ class Syshud < Formula
   desc "Minimal macOS system monitor: menu bar or desktop overlay HUD"
   homepage "https://github.com/deltabydelta/syshud"
   url "https://github.com/deltabydelta/syshud/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "eafe258a21bc06bf629748a0325adfeae95bc0425ef02e054ee4b42b26e504d5"
+  sha256 "b2bb8e4d6f7343c07e4eac20fa93bc07f432632a3db572cd1989cd785dd8ea74"
   license "MIT"
 
   def install
