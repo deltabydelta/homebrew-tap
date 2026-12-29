@@ -1,6 +1,6 @@
 cask "talkthread" do
-  version "0.2.0"
-  sha256 "5a8cc6f158e39d800c741f99c7a7896f9dd6f818b5787be67019c509780cceb7"
+  version "0.3.0"
+  sha256 "f596cee910dfae7a757f98fc789886332603a08308f9f1be814ec6ba8c084fd7"
 
   url "https://github.com/deltabydelta/talkthread/releases/download/v#{version}/Talkthread.dmg"
   name "Talkthread"
