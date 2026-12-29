@@ -1,6 +1,6 @@
 cask "tagmaker" do
-  version "0.1.0"
-  sha256 "010ca48d47073ea96c959186b44bc886215210601771a7a1b626d8667c67b31a"
+  version "0.1.1"
+  sha256 "f489aa04224b5e6562bac8bc27d8fd55f8e5e829b2d6787c0580dd0f8aa29947"
 
   url "https://github.com/deltabydelta/TagMaker/releases/download/v#{version}/TagMaker-#{version}.dmg"
   name "TagMaker"
