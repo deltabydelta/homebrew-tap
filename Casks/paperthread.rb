@@ -1,6 +1,6 @@
 cask "paperthread" do
-  version "0.6.0"
-  sha256 "9e8dba398d87e89e4cbf47aaa83b622ea46e52dd246e5e3c2e20a6679fb68f2a"
+  version "0.9.0"
+  sha256 "10ebaab91f19fb245c33455b27dc8fe7d23dbb4630b940042265c523b3e562a3"
 
   url "https://github.com/deltabydelta/paperthread/releases/download/v#{version}/Paperthread.dmg"
   name "Paperthread"
