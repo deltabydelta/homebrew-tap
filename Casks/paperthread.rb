@@ -1,6 +1,6 @@
 cask "paperthread" do
-  version "0.9.0"
-  sha256 "10ebaab91f19fb245c33455b27dc8fe7d23dbb4630b940042265c523b3e562a3"
+  version "0.11.0"
+  sha256 "8dfc9067a690892d123cbab2253d2eb868824a9a0c6034dd8928309586cf7ae9"
 
   url "https://github.com/deltabydelta/paperthread/releases/download/v#{version}/Paperthread.dmg"
   name "Paperthread"
@@ -15,6 +15,8 @@ cask "paperthread" do
 
   zap trash: [
     "~/Library/Application Support/paperthread",
+    "~/Library/Application Support/Google/Chrome/NativeMessagingHosts/io.github.deltabydelta.paperthread.json",
+    "~/Library/Application Support/BraveSoftware/Brave-Browser/NativeMessagingHosts/io.github.deltabydelta.paperthread.json",
     "~/Library/Caches/org.paperthread.desktop",
     "~/Library/Preferences/org.paperthread.desktop.plist",
     "~/Library/WebKit/org.paperthread.desktop",
