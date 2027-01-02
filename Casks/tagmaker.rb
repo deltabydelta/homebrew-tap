@@ -1,11 +1,11 @@
 cask "tagmaker" do
-  version "0.5.1"
-  sha256 "28a701457199906a5cc13f3531764e509f53e07f9c6462ad4f801f99d499e58e"
+  version "0.6.0"
+  sha256 "e733c81304cfadfa25c27adc2f992fd3a21f26966a979806eae9dc57148442e2"
 
   # While the repository is private, GitHub sends the DMG only with a login and
   # through its API. The number there is the DMG in the release.
   if (token = ENV.fetch("HOMEBREW_GITHUB_API_TOKEN", nil))
-    url "https://api.github.com/repos/deltabydelta/TagMaker/releases/assets/989736068",
+    url "https://api.github.com/repos/deltabydelta/TagMaker/releases/assets/990538518",
         header: [
           "Accept: application/octet-stream",
           "Authorization: Bearer #{token}",
